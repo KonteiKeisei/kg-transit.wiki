@@ -15,13 +15,15 @@ Flights need **[KG Cities](https://github.com/KonteiKeisei/kg-cities)**: its sce
 
 The trip runs in real time from curb to curb, so the table can play it out; pausing the game stops the clock.
 
-The trip is five scenes, each filling the free part of the canvas (under the scene navigation, beside the scene controls and the sidebar, above the chat's bottom line and any camera dock), with Foundry's interface on top as usual:
+The trip is seven scenes, each filling the free part of the canvas (under the scene navigation, beside the scene controls and the sidebar, above the chat's bottom line and any camera dock), with Foundry's interface on top as usual:
 
 1. **Departure terminal** (curb to gate): that airport's own 1980s terminal, still, the tarmac out of the windows by day or at dusk and the weather falling past the glass. The terminal's ambiance plays.
-2. **Jet bridge** (boarding, taxi and takeoff), the ambiance quieter.
-3. **Flight** (in the air): the plane from the side in its airline's tail colour (or your own livery), buffeted gently by the weather, the jets roaring. After dark the plane flies with its lights on: lit windows, navigation lights, flashing beacons and strobes. The cabin shows in its own window, like the subway ride window: in the corner beside the sidebar, above the chat's bottom line, resizable, with an expand button anyone can use to fill the screen.
-4. **Jet bridge** (taxi to the gate, off the plane).
-5. **Arrival terminal** (baggage claim and leaving the airport).
+2. **Jet bridge** (boarding), the ambiance quieter.
+3. **Cabin, taxiing out**: the cabin full screen, a generic airport out of its windows in perspective. Taxiway lights and signs come from the front and slide back past the window, with the runway, hangars, the terminal and its parked planes, and the city beyond. The engines idle. The last 20 seconds are the takeoff: full power, the runway rushing by faster and faster, the nose coming up, and the ground falling away until there is only sky. After dark the airport is lit and the cabin lights are turned down.
+4. **Flight** (in the air): the plane from the side in its airline's tail colour (or your own livery), buffeted gently by the weather, the jets roaring. After dark the plane flies with its lights on: lit windows, navigation lights, flashing beacons and strobes. The cabin shows in its own window, like the subway ride window: in the corner beside the sidebar, above the chat's bottom line, resizable, with an expand button anyone can use to fill the screen.
+5. **Cabin, taxiing in**: the landing rollout slowing on the runway, then taxiing to the gate and rolling to a stop.
+6. **Jet bridge** (off the plane).
+7. **Arrival terminal** (baggage claim and leaving the airport).
 
 - Each change of scene fades to black and back up on the next one, once its art has loaded; steps within a scene change nothing on screen.
 - The status line shows each step and the time it has left ("Boarding · 14 min left"); the arrival time stays top right.

@@ -8,6 +8,7 @@ The first time the GM views a KG Cities scene that has no network yet, KG Transi
 
 - the real lines in their real colours, branches split into their own services;
 - every station in its real place on the map, with transfers where the lines meet;
+- the lines following the real track KG Cities draws, curves and all, so the party rides where the trains really run (traced as travel nodes you can still drag; **Follow the tracks** in the editor traces them again);
 - tunnels, elevated track and bridges where they really are, with underground and above-ground platforms to match;
 - the fare of the time, and the original subway ride sound.
 

@@ -55,7 +55,9 @@ Between each pair of stations, pick what the riders see:
 - **Urban:** City, Downtown towers, Old town, Fantasy city, Elevated over the city, Industrial, Dockside.
 - **Open:** Suburbs, Countryside, Forest, Mountains, Coast, Bridge over water.
 
-The **minutes** box is optional: empty, the time comes from the map distance (the grey number is that estimate); type a number to set it yourself, for a line that winds a long way between close stations.
+The **minutes** box is optional: empty, the time comes from the length of the track on the map (the grey number is that estimate); type a number to set it yourself.
+
+**Curved track.** A stretch between two stops runs straight until you give it travel nodes. While the editor is open every line is drawn on the map, the selected line on top with its nodes as white dots: **double-click the track** to add a node, **drag** a node to bend the line through it, and **double-click** (or right-click) a node to remove it. A curved stretch shows its node count in the editor, with a **Straighten** button. The tokens ride along the curves, and travel times count the real length.
 
 ## 7. Network settings
 
@@ -69,4 +71,13 @@ Click the summary line near the top to open them: **Name** (it speaks the chat m
 4. Choose who pays (each rider, or the party's funds) and who sees the ride (riders only, or everyone).
 5. **Board.**
 
-Time runs one game second per real second; pausing the game pauses the train. The GM's buttons in the ride window: **Arrive** (the rest of the trip over ten seconds), **Next stop** (get off at the next station), **End** (stop where the train is).
+Time runs one game second per real second; pausing the game pauses the train. On the map the ride's tokens travel single file along the track, the party token in front, bobbing gently while the train moves.
+
+The GM's buttons in the ride window (players only get the full screen button):
+
+- **Skip to next stop**: on to the next stop over 5 seconds, then the ride carries on in real time.
+- **Get off next stop**: off here if the train is standing at a stop, or on to the next stop over 5 seconds and off there.
+- **Arrive**: the rest of the trip over 15 seconds.
+- **Emergency stop** (red): the train stops where it is and everyone gets off there.
+
+Getting off, the tokens gather just below the stop in as tight a circle as they make: the party token in the middle, the rest in evenly spaced rings around it.
