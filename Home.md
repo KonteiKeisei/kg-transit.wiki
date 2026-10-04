@@ -32,7 +32,7 @@ Neither module needs the other. Together they make a whole country to travel. Se
 ## What you need
 
 - Foundry VTT **v13**
-- **Calendaria**, for the clock, the weather and the time-skip cinematic
+- **Calendaria**, for the clock and the weather
 - The **dnd5e** system for fares and party features (the rest works on any system)
 - Optional: **KG Cities**, for real city scenes, automatic metros and flights
 
