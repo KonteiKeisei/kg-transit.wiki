@@ -32,7 +32,7 @@ Stations and routes come from OpenStreetMap, opening years from Wikidata. Boston
 
 ## Flights between cities
 
-KG Cities draws each city's 1986 airports on its maps. With KG Transit, clicking an airport books a flight to another city, and the whole trip plays out: the terminal, the jet bridge, the plane in its airline's colours, and arrival in the destination city's scene, generated if you do not have one yet. See [[Air Travel]].
+KG Cities draws each city's 1986 airports on its maps. With KG Transit, double-clicking an airport books a flight to another city, and the whole trip plays out: the terminal, the jet bridge, the plane in its airline's colours, and arrival in the destination city's scene, generated if you do not have one yet. See [[Air Travel]].
 
 ## Without KG Cities
 

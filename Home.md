@@ -25,7 +25,7 @@ The same tools work for any setting. A lantern-lit steam line between a castle t
 **[KG Cities](https://github.com/KonteiKeisei/kg-cities)** is a good module on its own: it turns real US cities into Foundry scenes from OpenStreetMap, set in the 1980s or today. KG Transit works directly with it. On a KG Cities scene:
 
 - **The city's metro sets itself up.** The real lines in their real colours, every station in its real place, transfers, tunnels, elevated track and bridges, and the fare of the time, as the network stood in the scene's era.
-- **Airports become flights.** Click an airport to fly the party to another city: the terminal, the jet bridge, the plane in its airline's colours, curb to curb in real time, landing in the destination city's scene.
+- **Airports become flights.** Double-click an airport to fly the party to another city: the terminal, the jet bridge, the plane in its airline's colours, curb to curb in real time, landing in the destination city's scene.
 
 Neither module needs the other. Together they make a whole country to travel. See [[KG Cities]].
 

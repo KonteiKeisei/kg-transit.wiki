@@ -1,6 +1,6 @@
 # Air Travel
 
-Flights need **[KG Cities](https://github.com/KonteiKeisei/kg-cities)**: its scenes draw each city's airports of 1986 in violet, terminals as buildings and the airfield's edge dashed. Hover one to read about it; as GM, click it to book a flight.
+Flights need **[KG Cities](https://github.com/KonteiKeisei/kg-cities)**: its scenes draw each city's airports of 1986 in violet, terminals as buildings and the airfield's edge dashed. Hover one to read about it; as GM, double-click it to book a flight.
 
 ## Booking
 
