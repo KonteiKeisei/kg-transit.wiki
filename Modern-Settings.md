@@ -4,7 +4,7 @@
 
 ## The quickest way: a real city
 
-With **KG Cities**, a generated city scene gets its **real metro** by itself, as it ran in the scene's era: the 1980s (1986, unless the scene says another year) or today. Boston, New York, Washington, Philadelphia, Baltimore, Atlanta, Chicago, San Francisco, Miami, St. Louis, Detroit, Los Angeles, Las Vegas and Austin are covered. See [[KG Cities]].
+With **[KG Cities](https://github.com/KonteiKeisei/kg-cities)**, a generated city scene gets its **real metro** by itself, as it ran in the scene's era: the 1980s (1986, unless the scene says another year) or today. Boston, New York, Washington, Philadelphia, Baltimore, Atlanta, Chicago, San Francisco, Miami, St. Louis, Detroit, Los Angeles, Las Vegas and Austin are covered. See [[KG Cities]].
 
 ## Building your own city's network
 

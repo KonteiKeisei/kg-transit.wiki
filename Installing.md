@@ -7,7 +7,9 @@
    Or download `kg-transit.zip` from the [latest release](https://github.com/KonteiKeisei/kg-transit/releases/latest) and extract it into your Foundry `Data/modules` folder (the zip holds the `kg-transit` folder at its top).
 2. Install and enable **Calendaria**. KG Transit needs it for its clock and weather and warns you if it is missing.
 3. Start your world and enable **KG Transit** in **Manage Modules**.
-4. Optional: enable **KG Cities** for real city scenes (see [[KG Cities]]).
+4. Optional: install **[KG Cities](https://github.com/KonteiKeisei/kg-cities)** for real city scenes, automatic metros and flights (see [[KG Cities]]), from its manifest URL:
+
+   `https://github.com/KonteiKeisei/kg-cities/releases/latest/download/module.json`
 
 ## First things to set
 

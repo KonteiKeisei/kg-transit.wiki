@@ -1,6 +1,6 @@
 # KG Cities
 
-**KG Cities** is a good module on its own: it generates scenes of real US cities from OpenStreetMap, in the 1980s or today, with landmarks and the city's look of the period. KG Transit works directly with it and adds two things to those scenes.
+**[KG Cities](https://github.com/KonteiKeisei/kg-cities)** is a good module on its own: it generates scenes of real US cities from OpenStreetMap, in the 1980s or today, with landmarks and the city's look of the period. KG Transit works directly with it and adds two things to those scenes.
 
 ## Automatic metros
 
@@ -37,3 +37,11 @@ KG Cities draws each city's 1986 airports on its maps. With KG Transit, clicking
 ## Without KG Cities
 
 KG Transit works on any scene without it: build your own networks with the editor ([[Your First Network]]). KG Cities without KG Transit is a complete city map module.
+
+## Getting KG Cities
+
+KG Cities is on GitHub at [KonteiKeisei/kg-cities](https://github.com/KonteiKeisei/kg-cities). Install it in Foundry from its manifest URL (**Add-on Modules > Install Module**):
+
+```
+https://github.com/KonteiKeisei/kg-cities/releases/latest/download/module.json
+```

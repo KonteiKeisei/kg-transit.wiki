@@ -16,6 +16,6 @@
 
 **No sound.** Pick a ride sound for the car in the module settings (or the network settings), and check the Environment volume in Foundry's audio settings.
 
-**The flight cannot reach its destination.** KG Cities must be active to find or generate the destination city's scene.
+**The flight cannot reach its destination.** [KG Cities](https://github.com/KonteiKeisei/kg-cities) must be active to find or generate the destination city's scene.
 
 Something else? Open an issue on the [repository](https://github.com/KonteiKeisei/kg-transit/issues).
