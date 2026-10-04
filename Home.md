@@ -35,3 +35,7 @@ Neither module needs the other. Together they make a whole country to travel. Se
 - **Calendaria**, for the clock, the weather and the time-skip cinematic
 - The **dnd5e** system for fares and party features (the rest works on any system)
 - Optional: **KG Cities**, for real city scenes, automatic metros and flights
+
+## License
+
+KG Transit is free to use, share and change for noncommercial purposes under the [PolyForm Noncommercial License 1.0.0](https://github.com/KonteiKeisei/kg-transit/blob/main/LICENSE). It may not be sold, in whole, in part or as a modified version. The OpenStreetMap-derived network and airport data stays under the Open Database License.
