@@ -13,6 +13,8 @@
 | Plane liveries folder | World | Your own airline liveries, `<airline>-<plane>.webp` or `.png`. See [[Custom Art and Sound]]. |
 | Ride sound volume | Each player | The ride sound, and the jet's engines in flight. |
 | Terminal ambiance volume | Each player | The airport terminal while a flight is on the ground. 50% by default. |
+| Flights: captain's word at taxi | World | Optional. Your own announcement for the start of taxiing out, any length. Empty uses the built-in one. |
+| Flights: captain's word before landing | World | Optional. Your own announcement for the start of the descent to landing, any length. Empty uses the built-in one. |
 | Station icon size | Each player | Size of the station icons on the map, in screen pixels. |
 
 ## Per network (in the editor)
